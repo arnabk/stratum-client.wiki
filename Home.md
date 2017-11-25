@@ -22,11 +22,11 @@ A NodeJS based stratum client for communication with stratum pool
       onNewMiningWork: (newWork) => console.log('[New Work]', newWork),
     });
 
-_server_ — stratum server to connect
+_server_ — stratum server to connect, **required**
 
-_port_ — port of the stratum server
+_port_ — port of the stratum server, **required**
 
-_worker_ — worker that should be authorized to do the mining
+_worker_ — worker that should be authorized to do the mining, **required**
 
 _autoReconnectOnError_ — Whether to reconnect on connection drops
 
