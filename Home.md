@@ -5,6 +5,7 @@ Welcome to the stratum-client wiki!
 ## Integration tests
 - Test for onError getting called
 - Test if autoconnect works
+- Test if onAthorize getting called
 - Test if onAuthorize getting called when not specified
 
 ## Unit tests
