@@ -23,3 +23,4 @@ Welcome to the stratum-client wiki!
 - Travis-ci integration to run int-test
 - Istanbul for code coverage
 - submitWork()
+- Update validation to make sure that onNewMiningWork is only allowed when worker is specified. Write tests for this function
