@@ -1,0 +1,19 @@
+Welcome to the stratum-client wiki!
+
+# TODO
+
+## Integration tests
+- Test for onError getting called
+- Test if autoconnect works
+- Test if onAuthorize getting called when not specified
+
+## Unit tests
+- onConnect
+- onClose
+- onAuthorize
+- onNewDifficulty
+- onSubscribe
+- onNewMiningWork
+
+## Misc
+- Update package.json for "test" script
