@@ -16,4 +16,4 @@ Welcome to the stratum-client wiki!
 - onNewMiningWork
 
 ## Misc
-- Update package.json for "test" script
+- Update package.json for `test` script
