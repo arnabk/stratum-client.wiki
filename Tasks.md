@@ -5,8 +5,6 @@ Welcome to the stratum-client wiki!
 ## Integration tests
 - Test for onError getting called
 - Test if autoconnect works
-- Test if onAthorize getting called
-- Test if onAuthorize getting called when not specified
 - Test onSubmitWork getting called
 
 ## Unit tests
@@ -23,4 +21,3 @@ Welcome to the stratum-client wiki!
 - Travis-ci integration to run int-test
 - Istanbul for code coverage
 - submitWork()
-- Update validation to make sure that onNewMiningWork is only allowed when worker is specified. Write tests for this function
