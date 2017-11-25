@@ -18,3 +18,5 @@ Welcome to the stratum-client wiki!
 
 ## Misc
 - Update package.json for `test` script
+- Travis-ci integration to run int-test
+- Istanbul for code coverage
